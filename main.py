@@ -2,7 +2,7 @@
 
 import os
 
-# Shipped / working on / blocked, in that order, with the blocker as the punchline.
+# Shipped / working on / blocked, in standup order, blocker as the punchline.
 ENTRY = (
     "Shipped: a summary of my summary. Working on: remembering why. "
     "Blocked by: my context window, which just said 'nice to meet you' again."
